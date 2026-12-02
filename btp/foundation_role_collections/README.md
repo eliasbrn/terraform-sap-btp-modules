@@ -87,5 +87,7 @@ No modules.
 
 ## Outputs
 
-No outputs.
+| Name | Description |
+| ---- | ----------- |
+| <a name="output_role_collections"></a> [role\_collections](#output\_role\_collections) | All Role Collections with their assigned roles |
 <!-- END_TF_DOCS -->
