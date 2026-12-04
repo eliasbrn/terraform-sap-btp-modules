@@ -124,8 +124,9 @@ No requirements.
 | <a name="output_cf_api_url"></a> [cf\_api\_url](#output\_cf\_api\_url) | API URL of the Cloud Foundry Organization |
 | <a name="output_cf_org_id"></a> [cf\_org\_id](#output\_cf\_org\_id) | ID of the Cloud Foundry Organization |
 | <a name="output_cf_org_name"></a> [cf\_org\_name](#output\_cf\_org\_name) | Name of the Cloud Foundry Org |
+| <a name="output_idp_app_origin"></a> [idp\_app\_origin](#output\_idp\_app\_origin) | The Origin of the Identity Provider for Applications |
+| <a name="output_idp_user_origin"></a> [idp\_user\_origin](#output\_idp\_user\_origin) | The Origin of the Identity Provider for Platform Users |
 | <a name="output_list_entitlements"></a> [list\_entitlements](#output\_list\_entitlements) | List of all Entitlements |
-| <a name="output_origin"></a> [origin](#output\_origin) | The origin of the identity provider |
 | <a name="output_space_foundation_id"></a> [space\_foundation\_id](#output\_space\_foundation\_id) | ID of the Space |
 | <a name="output_space_foundation_name"></a> [space\_foundation\_name](#output\_space\_foundation\_name) | Name of the Space |
 | <a name="output_space_project_id"></a> [space\_project\_id](#output\_space\_project\_id) | ID of the Space |
@@ -133,5 +134,4 @@ No requirements.
 | <a name="output_subaccount_id"></a> [subaccount\_id](#output\_subaccount\_id) | ID of the Subaccount |
 | <a name="output_subaccount_name"></a> [subaccount\_name](#output\_subaccount\_name) | Name of the subaccount |
 | <a name="output_subaccount_subdomain"></a> [subaccount\_subdomain](#output\_subaccount\_subdomain) | Subdomain of the subaccount |
-| <a name="output_user_origin"></a> [user\_origin](#output\_user\_origin) | The origin for user provisioning |
 <!-- END_TF_DOCS -->
