@@ -97,9 +97,9 @@ No outputs.
 | <a name="input_cf_org_id"></a> [cf\_org\_id](#input\_cf\_org\_id) | ID of the Cloud Foundry Organization | `string` | n/a | yes |
 | <a name="input_cf_spaces"></a> [cf\_spaces](#input\_cf\_spaces) | Lists all Cloud Foundry Space in the subaccount | `map(string)` | n/a | yes |
 | <a name="input_directory_id"></a> [directory\_id](#input\_directory\_id) | ID of the Directory | `string` | `null` | no |
+| <a name="input_idp_user_origin"></a> [idp\_user\_origin](#input\_idp\_user\_origin) | Identity Provider Origin used for all created platform users | `string` | n/a | yes |
 | <a name="input_subaccount_id"></a> [subaccount\_id](#input\_subaccount\_id) | ID of the Subaccount | `string` | n/a | yes |
 | <a name="input_subaccount_stage"></a> [subaccount\_stage](#input\_subaccount\_stage) | Stage of the Subaccount | `string` | n/a | yes |
-| <a name="input_user_origin"></a> [user\_origin](#input\_user\_origin) | Origin used for all created users | `string` | n/a | yes |
 | <a name="input_workplace_assignments_by_user"></a> [workplace\_assignments\_by\_user](#input\_workplace\_assignments\_by\_user) | List of Users with their e-mail and SAP IdM workplace | `map(list(string))` | n/a | yes |
 
 ## Outputs
