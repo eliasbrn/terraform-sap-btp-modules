@@ -16,12 +16,3 @@ variable "subaccount_stage" {
   }
 }
 
-variable "roles" {
-  description = "List of all roles assigned to the subaccount"
-  type = list(object({
-    name                 = string
-    role_template_name   = string
-    app_id               = optional(string)
-    role_template_app_id = optional(string)
-  }))
-}
