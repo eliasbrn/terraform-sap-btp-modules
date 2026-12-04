@@ -106,7 +106,9 @@ No outputs.
 
 | Name | Description |
 | ---- | ----------- |
-| <a name="output_subaccount_stage"></a> [subaccount\_stage](#output\_subaccount\_stage) | n/a |
-| <a name="output_user_workplaces"></a> [user\_workplaces](#output\_user\_workplaces) | List of all users with their permissions (Role Collections, CF Orgs, CF Spaces) |
-| <a name="output_users_with_workplaces"></a> [users\_with\_workplaces](#output\_users\_with\_workplaces) | List of all users with assigned SAP IdM Workplaces |
+| <a name="output_cf_org_roles_by_user"></a> [cf\_org\_roles\_by\_user](#output\_cf\_org\_roles\_by\_user) | List of all Users with their assigned Cloud Foundry Organization Roles |
+| <a name="output_cf_space_roles_by_space"></a> [cf\_space\_roles\_by\_space](#output\_cf\_space\_roles\_by\_space) | List of all Users with their assigned Cloud Foundry Space Roles, grouped by Spaces |
+| <a name="output_user_workplaces"></a> [user\_workplaces](#output\_user\_workplaces) | List of all User to Workplace Assignments with their Email, Workplace and Permissions (Role Collections, CF Orgs, CF Spaces) |
+| <a name="output_users_with_workplaces"></a> [users\_with\_workplaces](#output\_users\_with\_workplaces) | List of all Users with assigned SAP IdM Workplaces |
+| <a name="output_workplace_to_role_collection_assignments"></a> [workplace\_to\_role\_collection\_assignments](#output\_workplace\_to\_role\_collection\_assignments) | List of all Role Collections with their assigned Users, grouped by Workplaces |
 <!-- END_TF_DOCS -->
