@@ -76,7 +76,6 @@ No modules.
 | [btp_subaccount_role_collection.TRIAL_PRC_Subaccount_R_Space_Support](https://registry.terraform.io/providers/SAP/btp/latest/docs/resources/subaccount_role_collection) | resource |
 | [btp_subaccount_role_collection.TRIAL_PRC_Subaccount_R_UserAuthorizationViewer](https://registry.terraform.io/providers/SAP/btp/latest/docs/resources/subaccount_role_collection) | resource |
 | [btp_subaccount_role_collection.TRIAL_PRC_Subaccount_R_Viewer](https://registry.terraform.io/providers/SAP/btp/latest/docs/resources/subaccount_role_collection) | resource |
-| [btp_subaccount_roles.all](https://registry.terraform.io/providers/SAP/btp/latest/docs/data-sources/subaccount_roles) | data source |
 
 ## Inputs
 
