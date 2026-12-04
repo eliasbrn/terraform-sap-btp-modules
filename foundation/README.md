@@ -110,8 +110,9 @@ No requirements.
 
 | Name | Description | Type | Default | Required |
 | ---- | ----------- | ---- | ------- | :------: |
+| <a name="input_idp_app_origin"></a> [idp\_app\_origin](#input\_idp\_app\_origin) | Origin of the Custom Identity Provider for Applications | `string` | `"axafcftur"` | no |
+| <a name="input_idp_user_origin"></a> [idp\_user\_origin](#input\_idp\_user\_origin) | Origin of the Custom Identity Provider for Platform Users | `string` | `"axafcftur-platform"` | no |
 | <a name="input_landscape_name"></a> [landscape\_name](#input\_landscape\_name) | Name of the Landscape | `string` | n/a | yes |
-| <a name="input_origin"></a> [origin](#input\_origin) | Origin of the identity provider | `string` | `"axafcftur"` | no |
 | <a name="input_subaccount_parent"></a> [subaccount\_parent](#input\_subaccount\_parent) | Directory in which the subaccount is created | `string` | `null` | no |
 | <a name="input_subaccount_region"></a> [subaccount\_region](#input\_subaccount\_region) | Region of the Subaccount | `string` | n/a | yes |
 | <a name="input_subaccount_stage"></a> [subaccount\_stage](#input\_subaccount\_stage) | Stage of the Subaccount | `string` | n/a | yes |
