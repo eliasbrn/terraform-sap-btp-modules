@@ -3,7 +3,6 @@ locals {
   subaccount_subdomain = join("-", [lower(replace("trial-${var.landscape_name}-${var.subaccount_stage}", " ", "-"))])
   usage                = var.subaccount_stage == "PRD" ? "USED_FOR_PRODUCTION" : "NOT_USED_FOR_PRODUCTION"
   cf_org_instance      = join("-", [lower(replace("trial-cf-${var.landscape_name}-${var.subaccount_stage}", " ", "-"))])
-  user_origin          = "${var.origin}-platform"
 }
 
 # --------------------------------
@@ -39,7 +38,7 @@ resource "btp_subaccount_environment_instance" "this" {
 #   source = "../cf/org_role_assignments"
 
 #   cf_org_id = btp_subaccount_environment_instance.this.platform_id
-#   origin    = local.user_origin
+#   origin    = var.idp_user_origin
 
 #   org_role_assignments_by_user = {
 #     "braun_elias@gmx.de"      = ["organization_manager", "organization_user"],
@@ -73,7 +72,7 @@ resource "cloudfoundry_space_role" "provisioner" {
 #   source     = "../cf/space_role_assignments"
 
 #   space  = cloudfoundry_space.foundation.id
-#   origin = local.user_origin
+#   origin = var.idp_user_origin
 
 #   space_role_assignments_by_user = {
 #     "braun_elias@gmx.de"      = ["space_manager", "space_developer"],
@@ -179,7 +178,7 @@ module "foundation_role_collections" {
 #   depends_on = [module.foundation_role_collections]
 
 #   subaccount_id     = btp_subaccount.this.id
-#   default_origin_id = local.user_origin
+#   default_origin_id = var.idp_user_origin
 
 #   role_collection_assignments_by_user = [
 #     {
@@ -209,13 +208,13 @@ module "foundation_role_collections" {
 resource "btp_subaccount_trust_configuration" "this" {
   subaccount_id = btp_subaccount.this.id
 
-  name        = "IAS-${var.origin}"
-  description = "TRIAL IAS live Tenant - ${var.origin}"
-  origin      = var.origin
+  name        = "IAS-${var.idp_app_origin}"
+  description = "TRIAL IAS live Tenant - ${var.idp_app_origin}"
+  origin      = var.idp_app_origin
 
-  identity_provider = "${var.origin}.trial-accounts.ondemand.com"
-  domain            = "${var.origin}.trial-accounts.ondemand.com"
-  link_text         = "${var.origin}.trial-accounts.ondemand.com"
+  identity_provider = "${var.idp_app_origin}.trial-accounts.ondemand.com"
+  domain            = "${var.idp_app_origin}.trial-accounts.ondemand.com"
+  link_text         = "${var.idp_app_origin}.trial-accounts.ondemand.com"
 
   status = "active"
   #auto_create_shadow_users = true
