@@ -35,8 +35,14 @@ variable "subaccount_parent" {
   type        = string
 }
 
-variable "origin" {
-  description = "Origin of the identity provider"
+variable "idp_app_origin" {
+  description = "Origin of the Custom Identity Provider for Applications"
   default     = "axafcftur"
+  type        = string
+}
+
+variable "idp_user_origin" {
+  description = "Origin of the Custom Identity Provider for Platform Users"
+  default     = "axafcftur-platform"
   type        = string
 }
