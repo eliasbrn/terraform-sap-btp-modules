@@ -23,15 +23,4 @@ output "cf_space_roles_by_space" {
   value       = local.cf_space_roles_by_space
 }
 
-# --------------------------------
-# Trust Configuration
-# --------------------------------
-output "idp_app_origin" {
-  description = "The Origin of the Identity Provider for Applications"
-  value       = btp_subaccount_trust_configuration.this.origin
-}
 
-output "idp_user_origin" {
-  description = "The Origin of the Identity Provider for Platform Users"
-  value       = var.idp_user_origin
-}
