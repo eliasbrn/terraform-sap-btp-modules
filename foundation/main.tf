@@ -128,7 +128,6 @@ module "entitlements" {
   subaccount = btp_subaccount.this.id
 
   entitlements = {
-    "auditlog-viewer"  = ["free"],
     "autoscaler"       = ["standard"],
     "application-logs" = ["lite"],
     "connectivity"     = ["lite"],
@@ -139,13 +138,13 @@ module "entitlements" {
 # --------------------------------
 # Subscriptions
 # --------------------------------
- resource "btp_subaccount_subscription" "auditlog_viewer" {
-   depends_on = [module.entitlements]
-
-   subaccount_id = btp_subaccount.this.id
-   app_name      = "auditlog-viewer"
-   plan_name     = "free"
- }
+# resource "btp_subaccount_subscription" "auditlog_viewer" {
+#   depends_on = [module.entitlements]
+#
+#   subaccount_id = btp_subaccount.this.id
+#   app_name      = "auditlog-viewer"
+#   plan_name     = "free"
+# }
 
 # --------------------------------
 # Service Instances
