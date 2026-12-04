@@ -13,8 +13,8 @@ variable "cf_spaces" {
   type        = map(string)
 }
 
-variable "user_origin" {
-  description = "Origin used for all created users"
+variable "idp_user_origin" {
+  description = "Identity Provider Origin used for all created platform users"
   type        = string
 }
 
