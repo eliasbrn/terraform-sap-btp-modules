@@ -81,6 +81,7 @@ No modules.
 
 | Name | Description | Type | Default | Required |
 | ---- | ----------- | ---- | ------- | :------: |
+| <a name="input_roles"></a> [roles](#input\_roles) | List of all roles assigned to the subaccount | <pre>list(object({<br/>    name                 = string<br/>    role_template_name   = string<br/>    app_id               = optional(string)<br/>    role_template_app_id = optional(string)<br/>  }))</pre> | n/a | yes |
 | <a name="input_subaccount_id"></a> [subaccount\_id](#input\_subaccount\_id) | ID of the Subaccount | `string` | n/a | yes |
 | <a name="input_subaccount_stage"></a> [subaccount\_stage](#input\_subaccount\_stage) | Stage of the Subaccount | `string` | n/a | yes |
 
