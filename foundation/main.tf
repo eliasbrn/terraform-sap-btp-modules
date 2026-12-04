@@ -128,6 +128,7 @@ module "entitlements" {
   subaccount = btp_subaccount.this.id
 
   entitlements = {
+    "auditlog-viewer"  = ["free"],
     "autoscaler"       = ["standard"],
     "application-logs" = ["lite"],
     "connectivity"     = ["lite"],
