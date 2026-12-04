@@ -5,73 +5,73 @@ locals {
   role_definitions = {
     auditlog_management_auditor = {
       name          = "Auditlog_Auditor"
-      app_id        = "auditlog-management!b25"
+      app_id        = "auditlog-management!b1187"
       template_name = "Auditlog_Auditor"
     }
 
     auditlog_viewer_auditor = {
       name          = "Auditlog_Auditor"
-      app_id        = "auditlog-viewer-initial-content!t25"
+      app_id        = "auditlog-viewer-initial-content!t1187"
       template_name = "Auditlog_Auditor"
     }
 
     subaccount_admin = {
       name          = "Subaccount Admin"
-      app_id        = "cis-local!b2"
+      app_id        = "cis-local!b4"
       template_name = "Subaccount_Admin"
     }
 
     subaccount_viewer = {
       name          = "Subaccount Viewer"
-      app_id        = "cis-local!b2"
+      app_id        = "cis-local!b4"
       template_name = "Subaccount_Viewer"
     }
 
     cloud_connector_administrator = {
       name          = "Cloud Connector Administrator"
-      app_id        = "connectivity!b6"
+      app_id        = "connectivity!b7"
       template_name = "Cloud_Connector_Administrator"
     }
 
     cloud_connector_auditor = {
       name          = "Cloud Connector Auditor"
-      app_id        = "connectivity!b6"
+      app_id        = "connectivity!b7"
       template_name = "Cloud_Connector_Auditor"
     }
 
     destination_administrator = {
       name          = "Destination Administrator"
-      app_id        = "destination-xsappname!b7"
+      app_id        = "destination-xsappname!b62"
       template_name = "Destination_Administrator"
     }
 
     destination_viewer = {
       name          = "Destination Viewer"
-      app_id        = "destination-xsappname!b7"
+      app_id        = "destination-xsappname!b62"
       template_name = "Destination_Viewer"
     }
 
     subaccount_service_administrator = {
       name          = "Subaccount Service Administrator"
-      app_id        = "service-manager!b4"
+      app_id        = "service-manager!b1476"
       template_name = "Subaccount_Service_Administrator"
     }
 
     subaccount_service_auditor = {
       name          = "Subaccount Service Auditor"
-      app_id        = "service-manager!b4"
+      app_id        = "service-manager!b1476"
       template_name = "Subaccount_Service_Auditor"
     }
 
     user_role_administrator = {
       name          = "User and Role Administrator"
-      app_id        = "xsuaa!t1"
+      app_id        = "xsuaa!t8"
       template_name = "xsuaa_admin"
     }
 
     user_role_auditor = {
       name          = "User and Role Auditor"
-      app_id        = "xsuaa!t1"
+      app_id        = "xsuaa!t8"
       template_name = "xsuaa_auditor"
     }
   }
