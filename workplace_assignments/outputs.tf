@@ -1,14 +1,24 @@
 output "users_with_workplaces" {
-  description = "List of all users with assigned SAP IdM Workplaces"
+  description = "List of all Users with assigned SAP IdM Workplaces"
   value       = var.workplace_assignments_by_user
 }
 
 output "user_workplaces" {
-  description = "List of all users with their permissions (Role Collections, CF Orgs, CF Spaces)"
-  value = local.user_workplaces
+  description = "List of all User to Workplace Assignments with their Email, Workplace and Permissions (Role Collections, CF Orgs, CF Spaces)"
+  value       = local.user_workplaces
 }
 
+output "workplace_to_role_collection_assignments" {
+  description = "List of all Role Collections with their assigned Users, grouped by Workplaces"
+  value       = local.workplace_to_role_collection_assignments
+}
 
-output "subaccount_stage" {
-  value = var.subaccount_stage
+output "cf_org_roles_by_user" {
+  description = "List of all Users with their assigned Cloud Foundry Organization Roles"
+  value       = local.cf_org_roles_by_user
+}
+
+output "cf_space_roles_by_space" {
+  description = "List of all Users with their assigned Cloud Foundry Space Roles, grouped by Spaces"
+  value       = local.cf_space_roles_by_space
 }
