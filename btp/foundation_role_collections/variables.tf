@@ -15,3 +15,13 @@ variable "subaccount_stage" {
     error_message = "subaccount_stage must be one of: SBX, DEV, QA, INT, PRD."
   }
 }
+
+variable "roles" {
+  description = "List of all roles assigned to the subaccount"
+  type = list(object({
+    name                 = string
+    role_template_name   = string
+    app_id               = optional(string)
+    role_template_app_id = optional(string)
+  }))
+}
