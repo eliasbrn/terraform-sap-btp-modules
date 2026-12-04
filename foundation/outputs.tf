@@ -88,12 +88,12 @@ output "auditlog_management_id" {
 # --------------------------------
 # Trust Configuration
 # --------------------------------
-output "origin" {
-  description = "The origin of the identity provider"
+output "idp_app_origin" {
+  description = "The Origin of the Identity Provider for Applications"
   value       = btp_subaccount_trust_configuration.this.origin
 }
 
-output "user_origin" {
-  description = "The origin for user provisioning"
-  value       = local.user_origin
+output "idp_user_origin" {
+  description = "The Origin of the Identity Provider for Platform Users"
+  value       = var.idp_user_origin
 }
